@@ -119,10 +119,9 @@ section{padding:56px 0}
 .stack .v b{color:var(--sage)}
 .total-row{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;margin-bottom:4px}
 .total-row .de{color:var(--muted);text-decoration:line-through}
-.big-price{text-align:center;margin:14px 0 22px}
+.big-price{text-align:center;margin:14px 0 4px}
 .big-price .por{font-family:"Quicksand",sans-serif;font-size:56px;font-weight:700;color:var(--price);line-height:1}
 .big-price .cond{color:var(--muted);font-weight:700}
-.offer .cta{width:100%}
 .secure{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13.5px;color:var(--muted);font-weight:700}
 /* guarantee */
 .guarantee{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:760px;margin:0 auto}
@@ -170,13 +169,8 @@ section{padding:56px 0}
 .mock-note{max-width:34em;color:var(--muted);font-size:15px;text-align:center;margin:18px auto 0}
 @media (max-width:900px){.mockups{grid-template-columns:1fr;gap:36px}.tablet{transform:none}}
 @media (prefers-reduced-motion:reduce){.page.on{animation:none}}
-footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center}
 footer p{max-width:52em;margin:0 auto 10px}
-/* sticky mobile cta */
-.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-top:2px solid var(--pink-soft);box-shadow:0 -10px 28px rgba(125,95,192,.14);padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;align-items:center;gap:14px}
-.sticky-cta .p{font-family:"Quicksand",sans-serif;font-weight:700;font-size:22px;color:var(--price);line-height:1.05}
-.sticky-cta .p small{display:block;font-family:"Nunito Sans",sans-serif;font-size:12px;color:var(--muted);font-weight:700}
-.sticky-cta .cta{flex:1;padding:14px 18px;font-size:17px}
 /* modal */
 .modal-back{position:fixed;inset:0;background:rgba(64,53,90,.45);z-index:60;display:none;place-items:center;padding:20px}
 .modal-back.open{display:grid}
@@ -197,7 +191,6 @@ footer p{max-width:52em;margin:0 auto 10px}
   .price-badge{left:20px;bottom:20px;padding:9px 14px}
   .price-badge .por{font-size:25px}
   .panel img{aspect-ratio:16/10}
-  .sticky-cta{display:flex}
   section{padding:44px 0}
   .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center}
   .offer{padding:30px 22px}
@@ -236,10 +229,7 @@ footer p{max-width:52em;margin:0 auto 10px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}.hero-slide{transition:none}.phone-progress.run{animation:none}.mock-live i{animation:none}.tpage.on{animation:none}}
 
 /* botoes de venda em toda a pagina */
-.cta-row{text-align:center;margin-top:38px}
-.cta-row .cta{min-width:min(420px,100%)}
 .cta:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-#oferta{scroll-margin-top:24px}
 .final-cta{max-width:760px;margin:0 auto;text-align:center;background:linear-gradient(135deg,var(--pink-soft),var(--butter-soft),var(--sky-soft));border:3px dashed var(--pink);border-radius:32px;padding:42px 30px;box-shadow:var(--shadow)}
 .final-cta h2{font-size:clamp(26px,4vw,36px);margin-bottom:12px}
 .final-cta p{color:var(--muted);margin:0 auto 24px;max-width:34em}
@@ -247,11 +237,6 @@ footer p{max-width:52em;margin:0 auto 10px}
 .final-price{font-family:"Quicksand",sans-serif;font-weight:700;font-size:20px;margin-bottom:20px}
 .final-price s{color:var(--muted);font-size:16px}
 .final-price b{color:var(--price);font-size:30px}
-/* barra fixa: aparece ao rolar, some na oferta e no modal */
-.sticky-cta{display:flex;left:16px;right:16px;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));max-width:780px;margin:0 auto;border:2px solid var(--pink-soft);border-radius:24px;padding:12px 16px;transform:translateY(160%);transition:transform .3s ease}
-.sticky-cta.show{transform:none}
-body.modal-open .sticky-cta{transform:translateY(160%)}
-footer{padding-bottom:150px}
 /* alvos de toque maiores nas bolinhas */
 .hero-dots button,.dots button,.tdots button{width:28px;height:28px;background:transparent;border:none;box-shadow:none;position:relative;flex:none}
 .hero-dots button::after,.dots button::after,.tdots button::after{content:"";position:absolute;inset:8px;border-radius:50%;background:rgba(255,255,255,.65);border:2px solid #fff;box-shadow:0 2px 6px rgba(64,53,90,.25)}
@@ -273,7 +258,6 @@ footer{padding-bottom:150px}
 .modal .cta{width:100%;margin-top:18px}
 .checkout-note{display:none;background:var(--pink-soft);border:2px dashed var(--pink);border-radius:16px;padding:14px 16px;font-size:14px;font-weight:700;margin-top:14px}
 .checkout-note.show{display:block}
-@media (prefers-reduced-motion:reduce){.sticky-cta{transition:none}}
 .brand{font-family:"Quicksand",sans-serif;font-weight:700;font-size:22px;color:var(--pink-dark);margin-bottom:14px}
 
 /* ===== topo reorganizado: blocos separados, com respiro ===== */
@@ -441,7 +425,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
 .float-chip.c2{animation-delay:1.2s}
 .pager button{transition:transform .15s ease,border-color .15s ease}
 .pager button:hover{transform:scale(1.08);border-color:var(--pink)}
-.sticky-cta{border-color:#ffc7dc;box-shadow:0 -12px 30px rgba(194,42,99,.16)}
 @media (prefers-reduced-motion:reduce){
   .cta::after{display:none}
   .checks li,.hero-photo,.night-card,.step,.kit-item,.duo-card,.tab,.pager button{transition:none}
@@ -468,7 +451,7 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
         <li><span class="ok">✓</span><span><strong>Lê em minutos, no celular</strong><small>Roteiro curto para aplicar hoje à noite</small></span></li>
       </ul>
       <div class="hero-action">
-        <a class="cta" href="#oferta">Quero dormir na minha cama<small>kit completo por R$ 19,90 no Pix</small></a>
+        <button type="button" class="cta" data-buy>Quero dormir na minha cama<small>kit completo por R$ 19,90 no Pix</small></button>
         <div class="trust-row"><span>⚡ Acesso imediato</span><span>🔒 Pix ou cartão</span><span>🛡️ Garantia de 7 dias</span></div>
       </div>
     </div>
@@ -509,7 +492,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       <div class="night-card"><div class="hora">5h00</div><h3>Você “dorme” sentada</h3><p>Com medo de mexer e acordar ele, a poltrona vira sua cama. E o dia começa com você destruída.</p></div>
     </div>
     <div class="virada">Você não “estragou” seu bebê dando colo — colo é amor, não erro. O que aconteceu tem nome: <strong>associação de sono</strong>. Ele aprendeu que dormir = colo, peito ou balanço. A boa notícia: <strong>quem aprendeu um jeito, aprende outro</strong> — trocando a associação degrau por degrau, sem arrancar o apoio de uma vez.</div>
-    <div class="cta-row"><a class="cta" href="#oferta">Quero sair desse ciclo hoje<small>kit completo por R$ 19,90 no Pix · garantia de 7 dias</small></a></div>
   </div>
 </section>
 
@@ -524,7 +506,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       <div class="step"><div class="num">2</div><h3>Troque o apoio, não arranque</h3><p>Colo em pé → colo sentado → mão no peitinho no berço → só a sua voz. Cada noite, um apoio menor. É isso que evita o choro de abandono.</p></div>
       <div class="step"><div class="num">3</div><h3>Às 2h, a mesma resposta</h3><p>Nada de decidir de madrugada, no escuro e no limite. Você repete a resposta curta do plano — é a repetição que grava o hábito novo.</p></div>
     </div>
-    <div class="cta-row"><a class="cta" href="#oferta">Quero o plano das 7 noites<small>um degrau por noite, sem choro abandonado</small></a></div>
   </div>
 </section>
 
@@ -540,7 +521,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       <div class="kit-item"><div class="ico">🛁</div><div><h3>Ritual de 15 minutos</h3><p>A sequência curta e repetível que avisa o corpinho dele que é hora de dormir — sem depender do peito para apagar.</p><div class="val">Valor: R$ 17,00</div></div></div>
       <div class="kit-item"><div class="ico">📋</div><div><h3>Diário de progresso</h3><p>Folha simples para anotar cada noite e enxergar a evolução — é ela que te segura na noite difícil, quando dá vontade de desistir.</p><div class="val">Valor: R$ 9,00</div></div></div>
     </div>
-    <div class="cta-row"><a class="cta" href="#oferta">Quero os 4 materiais agora<small>de R$ 80,00 por R$ 19,90 · acesso imediato</small></a></div>
   </div>
 </section>
 
@@ -652,7 +632,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
         <p class="mock-note">Celular, tablet ou impresso e colado na geladeira. Sem aplicativo para baixar e sem senha para lembrar às 3h da manhã.</p>
       </div>
     </div>
-    <div class="cta-row"><a class="cta" href="#oferta">Quero ler no meu celular hoje à noite<small>PDF curto, letra grande, um passo por tela</small></a></div>
   </div>
 </section>
 
@@ -691,7 +670,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       </div>
       <div class="virada" style="margin-top:0"><strong>Sinais de que consolidou:</strong><br>ele resmunga, vira de lado e volta a dormir sem te chamar; você acorda assustada porque dormiu horas seguidas; a poltrona volta a ser só poltrona.</div>
     </div>
-    <div class="cta-row"><a class="cta" href="#oferta">Quero começar pela Noite 1<small>hoje ele ainda dorme no colo — do jeito novo</small></a></div>
   </div>
 </section>
 
@@ -718,7 +696,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
         </ul>
       </div>
     </div>
-    <div class="cta-row"><a class="cta" href="#oferta">É o meu caso — quero o kit<small>R$ 19,90 no Pix · sem mensalidade</small></a></div>
   </div>
 </section>
 
@@ -741,7 +718,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
         <div class="por" id="preco-final">R$ 19,90</div>
         <div class="cond">no Pix · ou em até 2x no cartão</div>
       </div>
-      <button type="button" class="cta" id="buy-btn">Quero o kit agora<small id="buy-sub">total de R$ 19,90 · acesso imediato</small></button>
       <div class="secure"><span>🔒 Pagamento seguro</span><span>⚡ Pix aprovado na hora</span><span>📱 Lê no celular</span></div>
     </div>
   </div>
@@ -756,7 +732,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
         <p>Você tem 7 dias para abrir, ler e começar. Se pensar “não é para a gente”, um e-mail resolve e devolvemos 100% do valor — sem formulário, sem interrogatório, sem letra miúda.</p>
       </div>
     </div>
-    <div class="cta-row"><a class="cta" href="#oferta">Quero testar sem risco por 7 dias<small>se não for para a sua família, devolvemos 100%</small></a></div>
   </div>
 </section>
 
@@ -780,7 +755,7 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       <h2>Hoje à noite pode ser a última na poltrona.</h2>
       <p>Você não precisa de mais uma dica solta de madrugada: precisa da ordem certa, noite após noite, com você do lado dele. Comece pela Noite 1 — o resto o plano decide por você.</p>
       <div class="final-price"><s>de R$ 80,00</s> por <b>R$ 19,90</b> no Pix</div>
-      <button type="button" class="cta" data-buy>Quero o Soninho no Berço agora<small id="final-sub">total de R$ 19,90 · acesso imediato · garantia de 7 dias</small></button>
+      <button type="button" class="cta" data-buy>Quero o Soninho no Berço agora<small>total de R$ 19,90 · acesso imediato · garantia de 7 dias</small></button>
       <div class="secure"><span>🔒 Pagamento seguro</span><span>⚡ Pix aprovado na hora</span><span>📱 Lê no celular</span></div>
     </div>
   </div>
@@ -793,11 +768,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
     <p>Resultados variam de bebê para bebê. Nenhuma promessa de resultado é feita nesta página.</p>
   </div>
 </footer>
-
-<div class="sticky-cta" id="sticky-cta">
-  <div class="p"><span id="sticky-price">R$ 19,90</span><small>kit completo · Pix</small></div>
-  <button type="button" class="cta" data-buy>Quero começar hoje</button>
-</div>
 
 <div class="modal-back" id="modal-back" role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="modal">
@@ -828,7 +798,7 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       document.getElementById(tab.getAttribute('data-panel')).hidden=false;
     });
   });
-  // ===== Venda: order bump, total, checkout e barra fixa =====
+  // ===== Venda: order bump, total e checkout =====
   // Cole aqui o link do checkout (Cakto, Hotmart etc.) para o botao
   // "Finalizar compra segura" levar direto ao pagamento.
   var CHECKOUT_URL='';
@@ -859,15 +829,12 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
     modalBump.checked=false;
     render();
     back.classList.add('open');
-    document.body.classList.add('modal-open');
     document.getElementById('checkout-btn').focus();
   }
   function close(){
     back.classList.remove('open');
-    document.body.classList.remove('modal-open');
     if(lastFocus&&lastFocus.focus)lastFocus.focus();
   }
-  document.getElementById('buy-btn').addEventListener('click',openModal);
   document.querySelectorAll('[data-buy]').forEach(function(b){b.addEventListener('click',openModal)});
   document.getElementById('modal-close').addEventListener('click',close);
   back.addEventListener('click',function(e){if(e.target===back)close()});
@@ -880,17 +847,6 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
       document.getElementById('checkout-note').classList.add('show');
     }
   });
-  // Barra fixa de compra: aparece ao rolar, some quando a oferta esta na tela
-  var sticky=document.getElementById('sticky-cta'), offerVisible=false;
-  function updateSticky(){
-    sticky.classList.toggle('show',window.scrollY>520&&!offerVisible);
-  }
-  window.addEventListener('scroll',updateSticky,{passive:true});
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(en){offerVisible=en[0].isIntersecting;updateSticky()},{threshold:.18})
-      .observe(document.getElementById('oferta'));
-  }
-  updateSticky();
   // Carrosséis passando sozinhos (hero, celular e tablet)
   var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function carousel(opts){
