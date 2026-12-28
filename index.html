@@ -48,7 +48,7 @@ section{padding:56px 0}
 .hero-photo{position:relative;background:#fff;padding:12px;border-radius:34px;box-shadow:var(--shadow);transform:rotate(-1.2deg);border:2px solid var(--pink-soft)}
 .hero-photo img{border-radius:24px;aspect-ratio:3/2;object-fit:cover;object-position:62% 50%;width:100%;height:auto}
 .price-badge{position:absolute;left:26px;bottom:26px;background:var(--card);border:2px dashed var(--pink);border-radius:20px;padding:12px 18px;box-shadow:var(--shadow);transform:rotate(-3deg)}
-.price-badge .de{font-size:13px;color:var(--muted);text-decoration:line-through;font-weight:700}
+.price-badge .de{font-size:14px;color:var(--ink);font-weight:800}
 .price-badge .por{font-family:"Quicksand",sans-serif;font-size:30px;font-weight:700;color:var(--price);line-height:1}
 .price-badge .pix{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 /* sections */
@@ -118,7 +118,7 @@ section{padding:56px 0}
 .stack .v{color:var(--muted);white-space:nowrap;font-weight:700}
 .stack .v b{color:var(--sage)}
 .total-row{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;margin-bottom:4px}
-.total-row .de{color:var(--muted);text-decoration:line-through}
+.total-row .de{color:var(--ink);font-size:18px;white-space:nowrap}
 .big-price{text-align:center;margin:14px 0 4px}
 .big-price .por{font-family:"Quicksand",sans-serif;font-size:56px;font-weight:700;color:var(--price);line-height:1}
 .big-price .cond{color:var(--muted);font-weight:700}
@@ -234,9 +234,10 @@ footer p{max-width:52em;margin:0 auto 10px}
 .final-cta h2{font-size:clamp(26px,4vw,36px);margin-bottom:12px}
 .final-cta p{color:var(--muted);margin:0 auto 24px;max-width:34em}
 .final-cta .cta{width:min(460px,100%)}
-.final-price{font-family:"Quicksand",sans-serif;font-weight:700;font-size:20px;margin-bottom:20px}
-.final-price s{color:var(--muted);font-size:16px}
-.final-price b{color:var(--price);font-size:30px}
+.final-price{font-family:"Quicksand",sans-serif;font-weight:700;margin-bottom:20px}
+.final-price .de{font-size:18px;color:var(--ink)}
+.final-price .por{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 8px;font-size:18px}
+.final-price b{color:var(--price);font-size:32px;white-space:nowrap}
 /* alvos de toque maiores nas bolinhas */
 .hero-dots button,.dots button,.tdots button{width:28px;height:28px;background:transparent;border:none;box-shadow:none;position:relative;flex:none}
 .hero-dots button::after,.dots button::after,.tdots button::after{content:"";position:absolute;inset:8px;border-radius:50%;background:rgba(255,255,255,.65);border:2px solid #fff;box-shadow:0 2px 6px rgba(64,53,90,.25)}
@@ -470,7 +471,7 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
         </div>
       </div>
       <div class="price-badge">
-        <div class="de">de R$ 80,00</div>
+        <div class="de">Antes R$ 80,00</div>
         <div class="por">R$ 19,90</div>
         <div class="pix">no Pix</div>
       </div>
@@ -754,7 +755,10 @@ body{background-image:radial-gradient(rgba(244,83,138,.20) 2px,transparent 2.2px
     <div class="final-cta">
       <h2>Hoje à noite pode ser a última na poltrona.</h2>
       <p>Você não precisa de mais uma dica solta de madrugada: precisa da ordem certa, noite após noite, com você do lado dele. Comece pela Noite 1 — o resto o plano decide por você.</p>
-      <div class="final-price"><s>de R$ 80,00</s> por <b>R$ 19,90</b> no Pix</div>
+      <div class="final-price">
+        <div class="de">Antes R$ 80,00</div>
+        <div class="por"><span>Agora</span> <b>R$ 19,90</b> <span>no Pix</span></div>
+      </div>
       <button type="button" class="cta" data-buy>Quero o Soninho no Berço agora<small>total de R$ 19,90 · acesso imediato · garantia de 7 dias</small></button>
       <div class="secure"><span>🔒 Pagamento seguro</span><span>⚡ Pix aprovado na hora</span><span>📱 Lê no celular</span></div>
     </div>
